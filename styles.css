@@ -1,0 +1,77 @@
+/* src/styles.css */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --gold: #C9A84C;
+  --gold-light: #F0D080;
+  --ink: #0A0702;
+  --ink2: #141008;
+  --cream: #FAF6EE;
+  --text-dim: rgba(250,246,238,0.5);
+  --text-mid: rgba(250,246,238,0.75);
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--ink);
+  color: var(--cream);
+  min-height: 100vh;
+}
+
+.brand-title {
+  font-family: 'Playfair Display', serif;
+  font-weight: 900;
+}
+
+.gold { color: var(--gold); }
+
+.page { max-width: 480px; margin: 0 auto; padding: 24px; min-height: 100vh; }
+
+.input {
+  width: 100%; padding: 14px; margin-bottom: 12px;
+  border: 1px solid rgba(201,168,76,0.3); border-radius: 6px;
+  background: rgba(255,255,255,0.04); color: var(--cream);
+  font-family: inherit; font-size: 14px;
+}
+.input::placeholder { color: #666; }
+
+.btn {
+  width: 100%; padding: 14px; border: none; border-radius: 6px;
+  background: var(--gold); color: var(--ink); font-weight: 700;
+  font-size: 14px; cursor: pointer; transition: background 0.2s;
+}
+.btn:hover { background: var(--gold-light); }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.btn-outline {
+  width: 100%; padding: 13px; border: 1px solid rgba(250,246,238,0.2); border-radius: 6px;
+  background: transparent; color: var(--cream); font-weight: 500; font-size: 13px; cursor: pointer;
+}
+
+.card {
+  display: flex; align-items: center; gap: 14px; padding: 16px;
+  background: rgba(255,255,255,0.04); border: 1px solid rgba(201,168,76,0.15);
+  border-radius: 8px; margin-bottom: 12px; cursor: pointer; text-decoration: none; color: inherit;
+}
+.card:hover { border-color: rgba(201,168,76,0.3); }
+.card-icon { font-size: 26px; }
+.card-title { font-weight: 700; color: var(--cream); font-size: 15px; }
+.card-desc { color: var(--text-dim); font-size: 12px; margin-top: 2px; }
+
+.entry-row { border-bottom: 1px solid rgba(255,255,255,0.08); padding: 12px 0; }
+.empty-state { color: var(--text-dim); text-align: center; margin-top: 30px; font-size: 13px; }
+
+.topbar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 24px; }
+.back-link { color: var(--gold); text-decoration: none; font-size: 14px; }
+
+.chat-bubble { padding: 12px 16px; border-radius: 12px; margin-bottom: 10px; max-width: 80%; }
+.chat-user { background: var(--gold); color: var(--ink); margin-left: auto; }
+.chat-ai { background: rgba(255,255,255,0.06); color: var(--cream); }
+
+.modal-overlay {
+  position: fixed; inset: 0; background: rgba(0,0,0,0.85);
+  display: flex; align-items: center; justify-content: center; padding: 24px; z-index: 50;
+}
+.modal-box {
+  background: var(--ink2); border-radius: 10px; padding: 28px; max-width: 360px; text-align: center;
+}
